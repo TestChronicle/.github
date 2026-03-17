@@ -11,7 +11,7 @@ TestChronicle is a flexible, lightweight test management and reporting platform 
 **Test Chronicle** is a comprehensive test data management and visualization platform that helps development teams track, visualize, and understand their test suites over time. It consists of two primary components:
 
 1. **test-chronicle** - A Next.js dashboard application for viewing test data and managing user accounts
-2. **test-chronicle-agent** - A CLI tool and GitHub Action for automatically detecting and syncing test data from projects
+2. [**test-chronicle-agent**](https://github.com/TestChronicle/test-chronicle-agent) - A CLI tool and GitHub Action for automatically detecting and syncing test data from projects
 
 ## Framework Adaptors
 
